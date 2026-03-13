@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cloud Kitchen</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#fafafa;
+color:#333;
+}
+
+header{
+background:#ff4d4d;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#222;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+height:60vh;
+background:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:50px;
+background:rgba(0,0,0,0.5);
+padding:20px;
+}
+
+.section{
+padding:60px 20px;
+text-align:center;
+}
+
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.order-buttons a{
+display:inline-block;
+margin:10px;
+padding:12px 25px;
+border-radius:5px;
+color:white;
+text-decoration:none;
+}
+
+.zomato{
+background:#e23744;
+}
+
+.swiggy{
+background:#fc8019;
+}
+
+footer{
+background:#222;
+color: pink;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🔥 My Cloud Kitchen</h1>
+<p>Fresh Food Delivered To Your Door</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#menu">Menu</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h1>Delicious Food, Fast Delivery</h1>
+</section>
+
+<section id="menu" class="section">
+<h2>Our Menu</h2>
+
+<div class="menu">
+
+<div class="card">
+<h3> king Bablu Biryani</h3>
+<p>₹299</p>
+</div>
+
+<div class="card">
+<h3> Bablu Paneer Butter Masala</h3>
+<p>₹799</p>
+</div>
+
+<div class="card">
+<h3> Himanshu Veg Fried Rice</h3>
+<p>₹999</p>
+</div>
+
+<div class="card">
+<h3> Uma Burger Combo</h3>
+<p>₹599</p>
+</div>
+
+</div>
+
+<div class="order-buttons">
+<a href="#" class="zomato">Order on Zomato</a>
+<a href="#" class="swiggy">Order on Swiggy</a>
+</div>
+
+</section>
+
+<section id="about" class="section">
+<h2>About Us</h2>
+<p>
+We are a cloud kitchen delivering fresh, hygienic and delicious meals directly to your home.  
+Our chefs cook with high quality ingredients and authentic recipes.
+</p>
+</section>
+
+<section id="contact" class="section">
+<h2>Contact</h2>
+<p>📞 +91 7000809125</p>
+<p>📧 bablucloudkitchen@email.com</p>
+<p>📍 Noida Sector-92, India</p>
+</section>
+
+<footer>
+<p>© 2026 My Cloud Kitchen</p>
+</footer>
+
+</body>
+</html>
